@@ -1,0 +1,12 @@
+aruco_box_graph:
+  ros__parameters:
+    dictionary: DICT_4X4_50
+    detection_resize_width: 960
+    min_marker_size_px: 12.0
+    marker_length_m: 0.060
+    boxes_yaml_path: ""          # set an absolute path later if you create groups/faces
+    fusion_mode: "group_by_ids"  # or "known_faces"
+    graph_mode: "nearest_k"      # or "distance_thresh"
+    k: 1
+    distance_thresh_m: 1.0
+    debug_view: true
